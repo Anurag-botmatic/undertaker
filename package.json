@@ -1,0 +1,19 @@
+{
+  "name": "undertaker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent development platform — build, test, orchestrate, and deploy AI agents",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter server dev\" \"pnpm --filter ui dev\"",
+    "build": "pnpm --filter shared build && pnpm --filter server build && pnpm --filter ui build",
+    "db:generate": "pnpm --filter server db:generate",
+    "db:migrate": "pnpm --filter server db:migrate"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
